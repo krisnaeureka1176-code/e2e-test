@@ -25,7 +25,13 @@ on:
 permissions: {}
 
 jobs:
+  gitleaks-security:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/gitleaks.yml
+
   deploy:
+    needs: gitleaks-security
     # Static group name on the job (not `github.workflow`): reusable workflows
     # inherit the caller's `github.workflow`, which would deadlock with a
     # caller whose own concurrency group uses `${{ github.workflow }}`.

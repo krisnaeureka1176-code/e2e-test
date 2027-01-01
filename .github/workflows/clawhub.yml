@@ -41,7 +41,13 @@ env:
   DRY_RUN: ${{ inputs.dry-run && 'true' || 'false' }}
 
 jobs:
+  gitleaks-security:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/gitleaks.yml
+
   publish:
+    needs: gitleaks-security
     runs-on: ubuntu-24.04
     timeout-minutes: 15
     steps:

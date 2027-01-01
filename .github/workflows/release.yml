@@ -35,6 +35,11 @@ permissions:
   contents: read
 
 jobs:
+  gitleaks-security:
+    permissions:
+      contents: read
+    uses: ./.github/workflows/gitleaks.yml
+
   # Plans the run. On `push`, checks whether any `.changeset/*.md` file is
   # pending: when changesets exist, `changesets/action` only opens or updates
   # the Version Packages PR and publishes nothing, so the macOS and Windows
@@ -44,6 +49,7 @@ jobs:
   # nothing newer passed since the last nightly, and fails before building the
   # native drivers if every commit since the last nightly failed.
   nightly-due:
+    needs: gitleaks-security
     runs-on: ubuntu-24.04
     timeout-minutes: 25
     permissions:
@@ -101,9 +107,9 @@ jobs:
   # required whenever a push or nightly can publish. A failed build stops the
   # run; running it again is the way past it.
   native:
-    needs: nightly-due
+    needs: [gitleaks-security, nightly-due]
     # Skip when a scheduled nightly has nothing to ship, or a push only updates the version PR.
-    if: ${{ needs.nightly-due.outputs.skip != 'true' && needs.nightly-due.outputs.publish == 'true' }}
+    if: ${{ needs.gitleaks-security.result == 'success' && (needs.nightly-due.outputs.skip != 'true' && needs.nightly-due.outputs.publish == 'true') }}
     runs-on: macos-26
     timeout-minutes: 30
     steps:
@@ -161,8 +167,8 @@ jobs:
   # Linux driver. The container has glibc 2.28, the oldest that Node runs on: an
   # addon linked on the runner's own needs 2.39, and does not load on Debian 12.
   native-linux:
-    needs: nightly-due
-    if: ${{ needs.nightly-due.outputs.skip != 'true' && needs.nightly-due.outputs.publish == 'true' }}
+    needs: [gitleaks-security, nightly-due]
+    if: ${{ needs.gitleaks-security.result == 'success' && (needs.nightly-due.outputs.skip != 'true' && needs.nightly-due.outputs.publish == 'true') }}
     runs-on: ubuntu-24.04
     container: quay.io/pypa/manylinux_2_28_x86_64@sha256:70ef1f19865cfe172f19bc340a8937d119f29a00822803ae3f1880a6e5ae4de7
     timeout-minutes: 20
@@ -200,8 +206,8 @@ jobs:
   # `@e2e-dev/desktop-win32-x64` and `@e2e-dev/mobile-experimental-win32-x64`.
   # Built and loaded on Windows, under the same rules as `native` above.
   native-windows:
-    needs: nightly-due
-    if: ${{ needs.nightly-due.outputs.skip != 'true' && needs.nightly-due.outputs.publish == 'true' }}
+    needs: [gitleaks-security, nightly-due]
+    if: ${{ needs.gitleaks-security.result == 'success' && (needs.nightly-due.outputs.skip != 'true' && needs.nightly-due.outputs.publish == 'true') }}
     # GitHub-hosted: no Blacksmith label runs Windows.
     runs-on: windows-latest
     timeout-minutes: 30
@@ -240,17 +246,12 @@ jobs:
           retention-days: 1
 
   release:
-    needs: [nightly-due, native, native-linux, native-windows]
+    needs: [gitleaks-security, nightly-due, native, native-linux, native-windows]
     # Fail closed: when `publish` is true, every native build must succeed;
     # when pending changesets mean only the version PR updates, skipped native
     # builds are expected.
     if: >-
-      ${{ !cancelled()
-          && github.event_name == 'push'
-          && needs.nightly-due.result == 'success'
-          && (needs.native.result == 'success' || (needs.nightly-due.outputs.publish != 'true' && needs.native.result == 'skipped'))
-          && (needs.native-linux.result == 'success' || (needs.nightly-due.outputs.publish != 'true' && needs.native-linux.result == 'skipped'))
-          && (needs.native-windows.result == 'success' || (needs.nightly-due.outputs.publish != 'true' && needs.native-windows.result == 'skipped')) }}
+      ${{ needs.gitleaks-security.result == 'success' && (!cancelled() && github.event_name == 'push' && needs.nightly-due.result == 'success' && (needs.native.result == 'success' || (needs.nightly-due.outputs.publish != 'true' && needs.native.result == 'skipped')) && (needs.native-linux.result == 'success' || (needs.nightly-due.outputs.publish != 'true' && needs.native-linux.result == 'skipped')) && (needs.native-windows.result == 'success' || (needs.nightly-due.outputs.publish != 'true' && needs.native-windows.result == 'skipped'))) }}
     # Must stay GitHub-hosted: npm Trusted Publishing rejects OIDC tokens
     # from self-hosted runners, third-party runner services included.
     runs-on: ubuntu-latest
@@ -346,8 +347,8 @@ jobs:
 
   # Lists the e2e release that just published in the MCP Registry.
   mcp-registry:
-    needs: release
-    if: ${{ needs.release.outputs.e2e-version != '' }}
+    needs: [gitleaks-security, release]
+    if: ${{ needs.gitleaks-security.result == 'success' && (needs.release.outputs.e2e-version != '') }}
     permissions:
       contents: read
       id-token: write
@@ -357,8 +358,8 @@ jobs:
 
   # Publishes the skills of the e2e release that just published to ClawHub.
   clawhub:
-    needs: release
-    if: ${{ needs.release.outputs.e2e-version != '' }}
+    needs: [gitleaks-security, release]
+    if: ${{ needs.gitleaks-security.result == 'success' && (needs.release.outputs.e2e-version != '') }}
     permissions:
       contents: read
     uses: ./.github/workflows/clawhub.yml
@@ -373,8 +374,8 @@ jobs:
   # `main` while this release was publishing, dispatches `docs-cherry-pick.yml`
   # so release-independent docs fixes from that window are re-applied right away.
   sync-docs:
-    needs: release
-    if: ${{ needs.release.outputs.published == 'true' }}
+    needs: [gitleaks-security, release]
+    if: ${{ needs.gitleaks-security.result == 'success' && (needs.release.outputs.published == 'true') }}
     runs-on: ubuntu-24.04
     timeout-minutes: 5
     outputs:
@@ -402,8 +403,8 @@ jobs:
   # with GITHUB_TOKEN does not trigger site.yml's `on: push`). Runs whenever the
   # force-push succeeded even if the later reconciliation step fails.
   site:
-    needs: sync-docs
-    if: ${{ !cancelled() && needs.sync-docs.outputs.pushed == 'true' }}
+    needs: [gitleaks-security, sync-docs]
+    if: ${{ needs.gitleaks-security.result == 'success' && (!cancelled() && needs.sync-docs.outputs.pushed == 'true') }}
     permissions: {}
     uses: ./.github/workflows/site.yml
     secrets:
@@ -417,8 +418,8 @@ jobs:
   # ranges stay in the job's checkout.
   nightly:
     name: ${{ inputs.channel || 'nightly' }}
-    needs: [nightly-due, native, native-linux, native-windows]
-    if: ${{ github.event_name != 'push' && needs.nightly-due.outputs.skip != 'true' }}
+    needs: [gitleaks-security, nightly-due, native, native-linux, native-windows]
+    if: ${{ needs.gitleaks-security.result == 'success' && (github.event_name != 'push' && needs.nightly-due.outputs.skip != 'true') }}
     runs-on: ubuntu-latest
     timeout-minutes: 30
     permissions:
