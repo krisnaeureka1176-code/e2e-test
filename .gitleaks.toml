@@ -1,0 +1,521 @@
+# Exact independently verified noncredentials only. Default rules retained.
+[extend]
+useDefault = true
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-broken-accessibility\\.a934587d2156436c\\.replay\\.yaml$"]
+regexes = ["^a934587d2156436c6f307216c057ef7c5438cdb890619b7c93cd88716ec655be$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-debounced-search\\.fac6579f4e453d0b\\.replay\\.yaml$"]
+regexes = ["^fac6579f4e453d0b05257c638cc82f6c8b2b0bdf36f8de3ac3f179132e878c10$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-async-states\\.285b4f3a766332a5\\.replay\\.yaml$"]
+regexes = ["^285b4f3a766332a5c3fc7083f7bb3798d0d9efa3034be7812b9ac91d876e8c64$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-error-recovery\\.c1b59568a56b28cc\\.replay\\.yaml$"]
+regexes = ["^c1b59568a56b28cc22df68820903854b4d9f54ed4b33ddc9da80ba4eac477957$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-choice-controls\\.713b01f6474b7565\\.replay\\.yaml$"]
+regexes = ["^713b01f6474b7565a5836794bcc210f227fae0fb45d9347181e4e1544e8e995e$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-debounced-search\\.edb3fc5ad289d545\\.replay\\.yaml$"]
+regexes = ["^edb3fc5ad289d545153622f3392b06ad714191532af98cb7cb95b42651c78d18$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-gestures\\.48b1e25915e3f66f\\.replay\\.yaml$"]
+regexes = ["^48b1e25915e3f66f6205decdc597640827d67d01c5ac26efc25638aea0c361cb$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-gestures\\.f514b70be1f98407\\.replay\\.yaml$"]
+regexes = ["^f514b70be1f98407cdc5089030d24ffd1fa498c2e6ba33cf42131d6725224be7$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-infinite-scroll-list\\.4de54524c68b45ca\\.replay\\.yaml$"]
+regexes = ["^4de54524c68b45ca3fbfc22d2038741ebf7aaa6bf6929dcad94a5dbf3ec377f3$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-choice-controls\\.e318d28511e23c46\\.replay\\.yaml$"]
+regexes = ["^e318d28511e23c46b2f37c61f2d029fa5b692c8723722b0be2c89d594800c720$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-login-form\\.4afca77c38448f16\\.replay\\.yaml$"]
+regexes = ["^4afca77c38448f16096850909eb63e9167658007c18d40f577fdccf00625a298$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-modal-flow\\.7e1d2d752cbce998\\.replay\\.yaml$"]
+regexes = ["^7e1d2d752cbce998c3ed42d3125bc379b0db81039122e5d83ed5b84690139688$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-permission-prompt\\.1c2f5a4ee33b745f\\.replay\\.yaml$"]
+regexes = ["^1c2f5a4ee33b745f3bed09d4ae1f7edb04f37e6ddabf4542188b08e254820321$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-product-catalog\\.2f427af14586a2c8\\.replay\\.yaml$"]
+regexes = ["^2f427af14586a2c880bc5f2d8c32abfb547a72bfd2ae352b53893e38e112ee75$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-sequential-onboarding\\.bc94dd2a090e3872\\.replay\\.yaml$"]
+regexes = ["^bc94dd2a090e38727ce062ee1c19a7fd2cf79973790e034cb36ea8d9516b77a6$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-text-input-variations\\.1263a084064f7de4\\.replay\\.yaml$"]
+regexes = ["^1263a084064f7de47585d5072b8c78532e4cedf8699cf19ca151b100b015bf98$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-vision-only\\.dd6afe47b8824501\\.replay\\.yaml$"]
+regexes = ["^dd6afe47b882450104632d207262d5fcebc2d6362bb1e63e376222ce06e6da04$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-webview-accessibility\\.3e51fa1addfe024a\\.replay\\.yaml$"]
+regexes = ["^3e51fa1addfe024a2a4ba443c50fc008317bf68f6abfeeb5fbf5501adc645de2$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-webview-accessibility\\.ce99391a5c62fd29\\.replay\\.yaml$"]
+regexes = ["^ce99391a5c62fd29a778c82891fae16f653da544f8484c0a053c4112436782fe$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-async-states\\.22408268aa57c5ca\\.replay\\.yaml$"]
+regexes = ["^22408268aa57c5cae6577e5e919da00a3336c29f8658806c35e12c0a9ece6c5a$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-apple-pay\\.1b98a4d892b24cb7\\.replay\\.yaml$"]
+regexes = ["^1b98a4d892b24cb772e882c059beb69daa9fc279d00886e179c3aff2d5b5dffd$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-broken-accessibility\\.be48f62c9fcd9141\\.replay\\.yaml$"]
+regexes = ["^be48f62c9fcd914178648ec59eea6f3bc1f820286e70180fcca0861d187d78b0$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-bottom-tabs\\.3d22c503f8d00005\\.replay\\.yaml$"]
+regexes = ["^3d22c503f8d000055d15b961403f973e08f85286b9a34a4f19b376b91e2d0896$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-bottom-tabs\\.7af9744ab690391b\\.replay\\.yaml$"]
+regexes = ["^7af9744ab690391b68c8f43f7a35f77666139a0243e78256460d22e0ef7ae009$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-flattened-registration-form\\.92eb538615c5452d\\.replay\\.yaml$"]
+regexes = ["^92eb538615c5452dc04e30e898cd134bcf970e2429325fa87ad3719c817403e6$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-flattened-login\\.43cf418c2a203e54\\.replay\\.yaml$"]
+regexes = ["^43cf418c2a203e54ca08579ba48de58c3c38217daf67e988cd14dab00c32b151$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-flattened-registration-form\\.43320c4f405f193e\\.replay\\.yaml$"]
+regexes = ["^43320c4f405f193e3f18768c5e8f18e27a0d35251f05f11a87d9b4606fa55b80$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-huge-virtualized-list\\.3808a576178f2ea2\\.replay\\.yaml$"]
+regexes = ["^3808a576178f2ea21c7de4c64e4ce88b5f0f2e5f547344bd5a335bb4203dcebf$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-error-recovery\\.6cd412c2f1c34552\\.replay\\.yaml$"]
+regexes = ["^6cd412c2f1c345526ec37f15cf29d37e152fc8f1c195667fd4207325b7ec6284$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-flattened-login\\.a275456c45f7e0ed\\.replay\\.yaml$"]
+regexes = ["^a275456c45f7e0ed3da5bcbd241fcee40e7d74fcdaa8f849dc75c9fab1ae02c7$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-login-form\\.94591c7cc72d4e5d\\.replay\\.yaml$"]
+regexes = ["^94591c7cc72d4e5d6fb3d53d29851c2a6efc1fa12d4d7e7005e436a414d3cd83$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-permission-prompt\\.62a58b949f71832c\\.replay\\.yaml$"]
+regexes = ["^62a58b949f71832cb2af78ea78b5d6420838b2b9d7b3e486f07bbcb0b3262cfd$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-sticky-chrome-target\\.75091c2fc0370026\\.replay\\.yaml$"]
+regexes = ["^75091c2fc03700265914f5f30acabd2c842a84d5b118090b7304043fcf2d0bb2$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-text-input-variations\\.a84458ec89933c03\\.replay\\.yaml$"]
+regexes = ["^a84458ec89933c037edbf34e1dddbb1b7c19795bfc1d4799f10001d8cc830822$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-sticky-chrome-target\\.17659c568cb9a693\\.replay\\.yaml$"]
+regexes = ["^17659c568cb9a693a7cba142d20fb1b1552cc141f166c7bdb35cbaf9239a17b6$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-apple-pay-billing-address\\.b0caeb2202d02531\\.replay\\.yaml$"]
+regexes = ["^b0caeb2202d0253163185b0ca9d06ec6cc278fba4cd752fdaba0a4579de29a9a$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-modal-flow\\.1c2b1b96d1b0d7f9\\.replay\\.yaml$"]
+regexes = ["^1c2b1b96d1b0d7f99ffff0bf07a68693501496139eee8120bbe60c3c15d43ad0$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-infinite-scroll-list\\.1c4065c68e3f32a8\\.replay\\.yaml$"]
+regexes = ["^1c4065c68e3f32a8ea7c3070c1ee8538ed57beae86cad5a06d5d49eb6e7921f1$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/mobile-benchmark/\\.e2e/cache/scenarios-act-completes-photo-picker\\.aa8c03574fe1e917\\.replay\\.yaml$"]
+regexes = ["^aa8c03574fe1e91783db265df1fb9d62144b65a38f575a6dc2acc05f67f34159$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/control-inventory-control-inventory-a-long-press-and-a\\.16374d19b3d2b6ec\\.replay\\.yaml$"]
+regexes = ["^16374d19b3d2b6ecac63ae462e0564cbe38e81a3255fc0a201dff74016bac8cf$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/control-inventory-control-inventory-back-returns-from-the\\.012b6ee2aff3889e\\.replay\\.yaml$"]
+regexes = ["^012b6ee2aff3889ec8e51930d2b45e264a204f03fedd1789f9ffb13ab27d0f75$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/control-inventory-control-inventory-check-picks-a-radio-the\\.daeb4f9acd462ee0\\.replay\\.yaml$"]
+regexes = ["^daeb4f9acd462ee04b664ed4d48ad55d5b1c5565611467d876059a6d495ba3e8$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/control-inventory-control-inventory-check-sets-the-checkbox\\.fdc0efe40fec2526\\.replay\\.yaml$"]
+regexes = ["^fdc0efe40fec25265da8f45e3f688537cb4bc23f963c6497c72f659c08501943$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/login-form-act-signs-in-with-the-benchmark-account\\.67c0e5a588c8a728\\.replay\\.yaml$"]
+regexes = ["^67c0e5a588c8a7288fd6b212b5d0e2574e2998201838a4df0fc7a7fd1138ce2b$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/planted-bugs-cart-totals-a-judgment-catches-the-stale-order\\.4decbbc4a6248d45\\.replay\\.yaml$"]
+regexes = ["^4decbbc4a6248d45bc2395222cff15d7d3ab2049b93ad6aa782769c81411df2f$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/planted-bugs-wishlist-a-judgment-catches-the-lost-saved\\.4af3504aba1beb11\\.replay\\.yaml$"]
+regexes = ["^4af3504aba1beb1108b7a29be20426c4402555431cb1fe986a47c8082925eeab$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-async-states\\.0f989516cffdcdae\\.replay\\.yaml$"]
+regexes = ["^0f989516cffdcdae2aa015bd7d4e5c3e384c5072befc2e468a9176469dcaaa05$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-context-menu-trap\\.40d3e6b1b04bb2f2\\.replay\\.yaml$"]
+regexes = ["^40d3e6b1b04bb2f249f0d1eac7666439da0dd7e846dc103d4162e7e58c007f18$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-date-picker\\.c2ae098d3d1ed6cc\\.replay\\.yaml$"]
+regexes = ["^c2ae098d3d1ed6ccf57e65bef53fbbbf87318b006d7a2aab877a14d6d2d6b605$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-debounced-search\\.2a8db07605bc0590\\.replay\\.yaml$"]
+regexes = ["^2a8db07605bc059084a1c260319128fab0c2587f82f4f9595719b389ab621c8f$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-drag-and-drop\\.ea6731569888e0a6\\.replay\\.yaml$"]
+regexes = ["^ea6731569888e0a661a0555d13d029b55a793f217fda3ba095a5e20cbcab60c9$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-gift-card-purchase\\.c6a64ca225cf3b4d\\.replay\\.yaml$"]
+regexes = ["^c6a64ca225cf3b4d880d8b1a609e63a422e3d343fd9848f1d3593af46b534aac$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-iframe-form\\.99be6bb798875c7e\\.replay\\.yaml$"]
+regexes = ["^99be6bb798875c7e53e5ed96e5f417f26c82f6cb64631e264b52a9c5c0fab44e$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-kanban-board\\.d137890c988698e2\\.replay\\.yaml$"]
+regexes = ["^d137890c988698e23a8afa4642367f453e222e809d3de7dd5a83547568cd2f70$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-new-tab-flow\\.c0950189edb6531f\\.replay\\.yaml$"]
+regexes = ["^c0950189edb6531f0a79aca7239c60f520b4cbb989ec55acfa8db87257b3bed3$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-otp-auto-advance\\.c0995918eae8332f\\.replay\\.yaml$"]
+regexes = ["^c0995918eae8332f6837840b8645ca5878cb9a1c73c5ef3f9f843228005f1106$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-overlay-trap\\.493418a40bf06fa4\\.replay\\.yaml$"]
+regexes = ["^493418a40bf06fa412a2d43f785f1b5aa20d105d04f0ed5650ba715e3d20564a$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-shadow-dom-form\\.578b0b73ab6d6815\\.replay\\.yaml$"]
+regexes = ["^578b0b73ab6d6815779373533fce1afa7abc4d3e72377dd70b34fe67af91adad$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-stale-dom\\.0acd41a40f89d844\\.replay\\.yaml$"]
+regexes = ["^0acd41a40f89d844efbc47c94c0dcf497de53af1a3520bb786e4fc0a64360726$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-sticky-chrome\\.ca110b29fd5d15db\\.replay\\.yaml$"]
+regexes = ["^ca110b29fd5d15dbfa166b8f97a8aceeaa9e028a800c1fe080385d6c365e0239$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-virtualized-table\\.48ce9791f33cbbf0\\.replay\\.yaml$"]
+regexes = ["^48ce9791f33cbbf051b702a1e157995d7d28d14da09fbbdf15b48a0ec59bbaa9$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-filters-the-list-and-the-url-carries-the\\.cd072fa7b1697aaa\\.replay\\.yaml$"]
+regexes = ["^cd072fa7b1697aaa807d7cda5246a01713fc2a76ace161173ae900a5ed636d0d$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/unique-cache-act-adds-an-address-with-a-run-unique-label\\.5a9c46be3b474b5c\\.replay\\.yaml$"]
+regexes = ["^5a9c46be3b474b5c3ea9c7e8cdb53b2e664161f703abe7c87d78ac3e16c6c519$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/control-inventory-control-inventory-upload-attaches-the\\.81300ac0b1569b3d\\.replay\\.yaml$"]
+regexes = ["^81300ac0b1569b3dc74b51c00d20c22f8ab78e00a228eab27d863f9bd2f06c3d$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-hover-menu\\.efe26773df3edfd4\\.replay\\.yaml$"]
+regexes = ["^efe26773df3edfd4218eebcfd87eb3f522a9ce88ab33d3a1e66be2dad01afdc6$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-infinite-scroll\\.578cb687706c0a83\\.replay\\.yaml$"]
+regexes = ["^578cb687706c0a83493e76ec49713b2fe50f662cf44c3bef57082c142e93c83d$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-lying-labels\\.93caac3a8e75aa99\\.replay\\.yaml$"]
+regexes = ["^93caac3a8e75aa99c50694c93249b9b6b628a35a15e7e1e438ba21e5eaec5479$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-promo-storefront\\.c95ea4d196632e42\\.replay\\.yaml$"]
+regexes = ["^c95ea4d196632e422e49d724b89042e050ecd61872be9c7a3311f708fce89c6c$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-playbook-cleanup\\.97855d7e54c372cd\\.replay\\.yaml$"]
+regexes = ["^97855d7e54c372cde74e1e77559be870a0176814dce20ddb1170741de65fc2b3$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/scenarios-act-completes-rich-text-editor\\.da09aa83e1db6b44\\.replay\\.yaml$"]
+regexes = ["^da09aa83e1db6b44817dad75a356f51e308770162128870964625c938fd986e1$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/control-inventory-control-inventory-scroll-to-brings-the\\.f1e9e9f7a68e2055\\.replay\\.yaml$"]
+regexes = ["^f1e9e9f7a68e205539d4eea03825676e286feee39df972b56f6d389d727a89a2$"]
+
+[[allowlists]]
+description = "replay cache digest: metadata key matches filename content identity"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)apps/web-benchmark/\\.e2e/cache/control-inventory-control-inventory-a-right-click-opens-the\\.d1a76e801a6a74bc\\.replay\\.yaml$"]
+regexes = ["^d1a76e801a6a74bca4188475cc865c194d1c05102463aac27e661be0ef421321$"]
+
+[[allowlists]]
+description = "documented public PostHog project token, not private API credential"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)packages/e2e/src/telemetry/posthog\\.ts$"]
+regexes = ["^phc_rT8hpREuSj5bRGPHP6KLKNuf4kfwhP4FEf6ahHHV2ZgH$"]
+
+[[allowlists]]
+description = "explicit synthetic provider-shaped fixture, exact literal only"
+condition = "AND"
+regexTarget = "secret"
+paths = ["(?:^|/)packages/e2e/tests/unit/ai-trace\\.test\\.ts$"]
+regexes = ["^synthetic-trace-secret-271828$"]
