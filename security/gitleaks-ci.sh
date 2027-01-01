@@ -47,8 +47,8 @@ mkdir -p "$tmp/source"
 git checkout-index --all --prefix="$tmp/source/"
 source_rc=0
 history_rc=0
-scan tracked-source dir "$tmp/source" || source_rc=$?
-scan fetched-history git --log-opts='--all' . || history_rc=$?
+scan tracked-source dir "$tmp/source" --config "$tmp/source/.gitleaks.toml" || source_rc=$?
+scan fetched-history git --config "$tmp/source/.gitleaks.toml" --gitleaks-ignore-path "$tmp/source/.gitleaksignore" --log-opts='--all' . || history_rc=$?
 if [[ "$source_rc" == 2 || "$history_rc" == 2 ]]; then echo 'ERROR scan incomplete'; exit 2; fi
 if [[ "$source_rc" != 0 || "$history_rc" != 0 ]]; then echo 'FAIL potential secrets; review privately and rotate genuine leaked credentials before release.'; exit 1; fi
 echo 'PASS tracked source and fetched Git history: no findings with configured scanner.'
